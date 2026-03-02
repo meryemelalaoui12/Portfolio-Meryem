@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meryem Elalaoui | Portfolio Web Full Stack</title>
+    <meta name="description"
+        content="Portfolio de Meryem Elalaoui, Développeuse Web Full Stack passionnée par l'innovation et la qualité du code.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">Meryem<span class="text-accent">.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#skills" class="nav-link">Compétences</a></li>
+                <li><a href="#experience" class="nav-link">Parcours</a></li>
+                <li><a href="#projects" class="nav-link">Réalisations</a></li>
+                <li><a href="#contact" class="btn btn-primary" style="margin-top: 0;">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-spacing">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <p class="greeting">Bonjour, je suis</p>
+                <h1 class="hero-title">Meryem <span class="gradient-text">Elalaoui</span></h1>
+                <h2 class="hero-subtitle">Je suis <span id="typewriter" class="text-accent"></span><span
+                        class="cursor">|</span></h2>
+                <p class="hero-description">
+                    Développeuse Web Full Stack et formatrice. J'aide à construire des applications web performantes,
+                    élégantes et orientées résultats, avec une expérience complète en React, Laravel et MERN stack.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Voir mes projets <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-outline">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal fade-right">
+                <div class="hero-image-wrapper glass">
+                    <!-- Placeholder pour votre photo -->
+                    <div class="image-placeholder">
+                        <i class="fas fa-code fa-4x text-accent"></i>
+                    </div>
+                </div>
+                <!-- Floating Elements -->
+                <div class="floating-badge badge-1 glass"><i class="fab fa-react" style="color: #f472b6;"></i> React.js
+                </div>
+                <div class="floating-badge badge-2 glass"><i class="fab fa-laravel" style="color: #db2777;"></i> Laravel
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-spacing">
+        <div class="container">
+            <h2 class="section-title reveal">À <span class="gradient-text">Propos</span></h2>
+            <div class="about-grid">
+                <div class="about-text glass reveal fade-left">
+                    <p>
+                        Technicienne spécialisée en développement digital, option Web Full Stack. Maîtrise de React,
+                        Laravel, et intégration d'APIs.
+                        Créative, orientée vers les résultats, passionnée par l'innovation et la qualité du code, avec
+                        un esprit d'équipe fort et un dynamisme à toute épreuve.
+                    </p>
+                    <div class="personal-skills mt-4">
+                        <h3 class="mb-2">Soft Skills :</h3>
+                        <div class="tags">
+                            <span class="tag">Esprit d'équipe</span>
+                            <span class="tag">Active</span>
+                            <span class="tag">Dynamique</span>
+                            <span class="tag">Pédagogue</span>
+                        </div>
+                    </div>
+                    <div class="languages mt-4">
+                        <h3 class="mb-2">Langues :</h3>
+                        <ul class="lang-list">
+                            <li><i class="fas fa-check text-accent"></i> Arabe (Maternelle)</li>
+                            <li><i class="fas fa-check text-accent"></i> Français (Intermédiaire)</li>
+                            <li><i class="fas fa-check text-accent"></i> Anglais (Élémentaire)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-stats display-grid grid-cols-2 gap-4 reveal fade-right">
+                    <div class="stat-card glass">
+                        <i class="fas fa-laptop-code text-accent fa-2x"></i>
+                        <h3 class="stat-number">Full Stack</h3>
+                        <p class="stat-label">Développement</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <i class="fas fa-database text-accent fa-2x"></i>
+                        <h3 class="stat-number">Data</h3>
+                        <p class="stat-label">Modélisation & BDD</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <i class="fas fa-chalkboard-teacher text-accent fa-2x"></i>
+                        <h3 class="stat-number">Formation</h3>
+                        <p class="stat-label">Transmission du savoir</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <i class="fas fa-layer-group text-accent fa-2x"></i>
+                        <h3 class="stat-number">UI/UX</h3>
+                        <p class="stat-label">Intégration Maquette</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-spacing relative">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Compétences <span class="gradient-text">Techniques</span></h2>
+            <div class="skills-grid mt-5">
+                <!-- Frontend -->
+                <div class="skill-category glass reveal fade-bottom">
+                    <div class="category-header">
+                        <i class="fas fa-desktop category-icon"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-react" style="color: #f472b6;"></i>
+                                React.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-js" style="color: #c084fc;"></i> JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-css3-alt" style="color: #db2777;"></i>
+                                HTML5/CSS3/Bootstrap</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-figma" style="color: #f472b6;"></i> Figma
+                                (Maquettage)</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category glass reveal fade-bottom delay-100">
+                    <div class="category-header">
+                        <i class="fas fa-server category-icon"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-laravel" style="color: #db2777;"></i>
+                                Laravel</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-php" style="color: #c084fc;"></i> PHP
+                                (Architecture MVC)</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-node-js" style="color: #f472b6;"></i> MERN
+                                Stack</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fab fa-python" style="color: #db2777;"></i> Python
+                                (Tkinter) 9</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database & Tools -->
+                <div class="skill-category glass reveal fade-bottom delay-200">
+                    <div class="category-header">
+                        <i class="fas fa-tools category-icon"></i>
+                        <h3>Base de données & Outils</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fas fa-database" style="color: #c084fc;"></i>
+                                MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fas fa-server" style="color: #f472b6;"></i>
+                                MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name"><i class="fas fa-project-diagram" style="color: #db2777;"></i>
+                                Réaliser des diagrammes UML</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="timeline-section section-spacing">
+        <div class="container">
+            <h2 class="section-title text-center reveal">Parcours <span class="gradient-text">Professionnel &
+                    Académique</span></h2>
+
+            <div class="tabs-container reveal mt-5">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="showTab('exp')"><i class="fas fa-briefcase"></i>
+                        Expérience</button>
+                    <button class="tab-btn" onclick="showTab('edu')"><i class="fas fa-graduation-cap"></i>
+                        Formation</button>
+                </div>
+
+                <!-- Experience Timeline -->
+                <div id="exp" class="tab-content active">
+                    <div class="timeline">
+                        <div class="timeline-item glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">04/08/2025 - Présent</div>
+                            <h3 class="timeline-title">Assistante pédagogique et formatrice permanente</h3>
+                            <h4 class="timeline-company">École IPST, Fès</h4>
+                        </div>
+                        <div class="timeline-item glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">20/09/2023 à 30/07/2025</div>
+                            <h3 class="timeline-title">Formatrice d'Application</h3>
+                            <h4 class="timeline-company">Société AUDOUNE, Fès</h4>
+                        </div>
+                        <div class="timeline-item glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">27/02/2023 à 03/04/2023</div>
+                            <h3 class="timeline-title">Stage Développeuse</h3>
+                            <h4 class="timeline-company">WEBMARKO, Fès</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Timeline -->
+                <div id="edu" class="tab-content">
+                    <div class="timeline">
+                        <div class="timeline-item glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2021 - 2023</div>
+                            <h3 class="timeline-title">Technicienne Spécialisée En Développement Digital</h3>
+                            <h4 class="timeline-company">Fès</h4>
+                        </div>
+                        <div class="timeline-item glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2019 - 2020</div>
+                            <h3 class="timeline-title">BAC Scientifique</h3>
+                            <h4 class="timeline-company">Sciences de la Vie et de la Terre</h4>
+                        </div>
+                        <div class="timeline-item glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">Certifications</div>
+                            <h3 class="timeline-title">PCAP Python (2022) / Excel & Word 2016 (2022)</h3>
+                            <h4 class="timeline-company">En ligne</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-spacing relative">
+        <div class="container">
+            <h2 class="section-title reveal">Mes <span class="gradient-text">Réalisations</span></h2>
+            <div class="projects-grid mt-5">
+
+                <!-- Project 1 -->
+                <div class="project-card glass reveal fade-bottom">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, #f472b6, #c084fc);">
+                        <i class="fas fa-hotel fa-3x text-white"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MVC</span>
+                        </div>
+                        <h3 class="project-title">Gestion Hôtelière</h3>
+                        <p class="project-desc">Réaliser un site Web de gestion Hôtelière en PHP avec l'architecture
+                            logicielle MVC.</p>
+                        <a href="#" class="project-link">Détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass reveal fade-bottom delay-100">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, #db2777, #f472b6);">
+                        <i class="fas fa-home fa-3x text-white"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">ReactJs</span>
+                            <span class="tag">Redux</span>
+                        </div>
+                        <h3 class="project-title">Gestion Immobilière</h3>
+                        <p class="project-desc">Projet web de gestion immobilière moderne via React.js et Redux pour la
+                            gestion d'état centralisée.</p>
+                        <a href="#" class="project-link">Détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass reveal fade-bottom delay-200">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, #e879f9, #c084fc);">
+                        <i class="fas fa-shopping-cart fa-3x text-white"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">WORDPRESS</span>
+                            <span class="tag">E-commerce</span>
+                        </div>
+                        <h3 class="project-title">Gestion Vente</h3>
+                        <p class="project-desc">Projet web de gestion de vente et boutique en ligne via le puissant CMS
+                            WORDPRESS.</p>
+                        <a href="#" class="project-link">Détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass reveal fade-bottom delay-300">
+                    <div class="project-img-placeholder" style="background: linear-gradient(135deg, #c084fc, #a855f7);">
+                        <i class="fas fa-calendar-check fa-3x text-white"></i>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">MERN Stack</span>
+                            <span class="tag">API Rest</span>
+                        </div>
+                        <h3 class="project-title">Gestion de Rendez-vous</h3>
+                        <p class="project-desc">Projet web complet de gestion de Rendez-vous via la méthode MERN
+                            (MongoDB, Express, React, Node).</p>
+                        <a href="#" class="project-link">Détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-spacing">
+        <div class="container">
+            <div class="contact-wrapper glass reveal">
+                <div class="contact-info">
+                    <h2 class="section-title mb-4" style="text-align: left; margin-bottom: 20px;">Prenons <span
+                            class="gradient-text">Contact</span></h2>
+                    <p class="mb-4 text-muted">Intéressée par mon profil ou vous avez un projet en tête ? Je suis
+                        disponible pour relever de nouveaux défis numériques.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="icon-box">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:meryem.elalaoui.contact@gmail.com"
+                                    class="text-secondary">meryem.elalaoui.contact@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="icon-box">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <a href="tel:+212775705180" class="text-secondary">+212 775-705180</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="icon-box">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Adresse</h4>
+                                <span class="text-secondary">Rue 39 N°1 Hay El Amal<br>Bab Siffer Fes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" class="form-control glass-input" placeholder="Votre Nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control glass-input" placeholder="Votre Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control glass-input" rows="5" placeholder="Votre Message"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full"
+                        style="width: 100%; justify-content: center;">Envoyer le message <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h3 class="mb-2">Meryem Elalaoui</h3>
+            <p class="text-muted mb-4">Développeuse Web Full Stack passionnée.</p>
+            <div class="footer-socials mb-4">
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-gitlab"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Meryem Elalaoui. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
